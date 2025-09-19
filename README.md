@@ -33,6 +33,7 @@ _[writing.io](https://writing.io/?utm_source=ruby-openai) - The #1 platform for 
 | | [Codeminer42](https://www.codeminer42.com/) | Staff augmentation, outsourcing, training, technical and skill assessment. | | [2024/09](https://www.linkedin.com/company/codeminer42/) |
 | AI | [Sublayer](https://sublayer.com) | A model-agnostic AI Agent framework for Ruby. | | [2024/09](https://github.com/sublayerapp/sublayer) |
 | Automotive | [Carwow](https://carwow.co.uk) | Car changing is a big deal. | [💻](https://www.carwow.co.uk/jobs#open-roles) | [2024/09](https://www.carwow.co.uk/jobs#jobs-widget) |
+| Civic Tech | [Go Vocal](https://www.govocal.com/) | A digital democracy platform that helps governments engage residents in decision-making through participatory tools and AI-powered insights. | [💻](https://www.govocal.com/careers) | |
 | Community Tools | [Circle.so](https://circle.so/) | The all-in-one community platform for creators and brands. | [💻](https://circle.so/careers) | |
 | Crypto | [Coinbase](https://coinbase.com/) | Platform for buying, selling and trading crypto. | [💻](https://www.coinbase.com/en-gb/careers/positions) | |
 | | [CoinGecko](https://coingecko.com/) | Provides a fundamental analysis of the crypto market. | [💻](https://www.coingecko.com/en/careers) | |
